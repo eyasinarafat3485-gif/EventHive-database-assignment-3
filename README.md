@@ -99,6 +99,6 @@ eventhive-assignment-3/
 
     ## Project Links
 
-- **GitHub Repository:** [Add your repository URL here]
+- **GitHub Repository:** https://github.com/eyasinarafat3485-gif/EventHive-database-assignment-3
 - **ERD Diagram:** https://drawsql.app/teams/md-eyasin/diagrams/eventhive-erd
 - **Viva Video:** [Add your video URL here]
