@@ -85,6 +85,23 @@ Some important rules implemented in this project:
 - Booking total price is calculated using the event price at the time of booking.
 - The updated_at field changes automatically when a record is updated.
 
+
+## SQL Queries
+
+The project includes four SQL queries to generate useful reports:
+
+1. **Booking History:** Shows all bookings, including cancelled bookings, with attendee and event information.
+2. **Events with No Booking History:** Finds events that have never received any bookings.
+3. **Available Tech Events:** Lists upcoming tech events with available seats after the specified cutoff date.
+4. **Ticket Sales and Revenue:** Calculates confirmed bookings, total tickets sold, and revenue for popular events.
+
+
+## Project Links
+
+- **GitHub Repository:** https://github.com/eyasinarafat3485-gif/EventHive-database-assignment-3
+- **ERD Diagram:** https://drawsql.app/teams/md-eyasin/diagrams/eventhive-erd
+- **Viva Video:** https://drive.google.com/drive/folders/1HcsA1b8x7mcCswWHjUWa0_aDhvmTZIHF?usp=sharing
+
 ## Project Structure
 
 ```text
@@ -96,9 +113,3 @@ eventhive-assignment-3/
 └── database/
     ├── schema.sql
     └── seed.sql
-
-    ## Project Links
-
-- **GitHub Repository:** [https://github.com/eyasinarafat3485-gif/EventHive-database-assignment-3]
-- **ERD Diagram:** https://drawsql.app/teams/md-eyasin/diagrams/eventhive-erd
-- **Viva Video:** https://drive.google.com/drive/folders/1HcsA1b8x7mcCswWHjUWa0_aDhvmTZIHF?usp=sharing
