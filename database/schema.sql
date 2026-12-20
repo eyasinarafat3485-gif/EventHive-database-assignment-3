@@ -97,10 +97,14 @@ BEGIN
         INTO confirmed_tickets
         FROM bookings
         WHERE event_id = OLD.id
-          AND status = 'confirmed';
+        AND status = 'confirmed';
 
         IF NEW.total_seats < confirmed_tickets THEN
-            RAISE EXCEPTION 'Total seats cannot be less than confirmed tickets';
+           RAISE EXCEPTION 'Total seats cannot be less than confirmed tickets';
+        END IF;
+
+        IF NEW.total_seats IS DISTINCT FROM OLD.total_seats THEN
+           NEW.available_seats := NEW.total_seats - confirmed_tickets;
         END IF;
 
     END IF;

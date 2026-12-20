@@ -25,7 +25,7 @@ ORDER BY e.id ASC;
 SELECT id AS event_id, title, available_seats, price FROM events
 WHERE category = 'tech'
   AND available_seats >= 1
-  AND event_date >= '2027-02-01 09:00:00+06'
+  AND event_date >= TIMESTAMPTZ '2027-02-01 09:00:00+06'
 ORDER BY event_date ASC, id ASC;
 
 
